@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREA TU CONTENIDO — Estrategia, Contenido e Identidad</title>
+  <meta name="description" content="Estrategia, contenido e identidad para negocios que hacen bien las cosas y quieren que su marca lo refleje. Based in Buenos Aires.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ════════ SVG DEFS ════════ -->
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+    <defs>
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+        <feBlend in="SourceGraphic" mode="multiply"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ════════ SCROLL INDICATOR ════════ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ════════ URGENCY BAR ════════ -->
+  <div class="urgency-bar" id="urgencyBar">
+    <div class="urgency-bar__track">
+      <div class="urgency-bar__content">
+        <span class="urgency-bar__dot"></span>
+        <span>Cupos mayo · <strong>3 espacios disponibles</strong></span>
+        <span class="urgency-bar__sep">·</span>
+        <span>Nuevos proyectos con inicio en <strong>2 semanas</strong></span>
+        <span class="urgency-bar__sep">·</span>
+        <span><a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20reservar%20un%20espacio" target="_blank" rel="noopener">Reservar espacio →</a></span>
+        <span class="urgency-bar__sep">·</span>
+      </div>
+      <div class="urgency-bar__content" aria-hidden="true">
+        <span class="urgency-bar__dot"></span>
+        <span>Cupos mayo · <strong>3 espacios disponibles</strong></span>
+        <span class="urgency-bar__sep">·</span>
+        <span>Nuevos proyectos con inicio en <strong>2 semanas</strong></span>
+        <span class="urgency-bar__sep">·</span>
+        <span><a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20reservar%20un%20espacio" target="_blank" rel="noopener">Reservar espacio →</a></span>
+        <span class="urgency-bar__sep">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════ HEADER ════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <img src="assets/images/logo.png" alt="CREA TU CONTENIDO" class="header__logo-img">
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="#servicios" class="header__link" data-nav>Servicios</a>
+        <a href="#casos" class="header__link" data-nav>Casos</a>
+        <a href="#estrategia" class="header__link" data-nav>Estrategia</a>
+        <a href="#nosotros" class="header__link" data-nav>Nosotros</a>
+        <a href="#contacto" class="header__link" data-nav>Contacto</a>
+      </nav>
+      <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="header__cta btn btn--pill btn--navy">Empezar →</a>
+      <button class="header__hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="mobile-menu__nav">
+        <a href="#router" class="mobile-menu__link" data-nav>¿Qué buscás?</a>
+        <a href="#servicios" class="mobile-menu__link" data-nav>Servicios</a>
+        <a href="#casos" class="mobile-menu__link" data-nav>Casos</a>
+        <a href="#estrategia" class="mobile-menu__link" data-nav>Estrategia</a>
+        <a href="#nosotros" class="mobile-menu__link" data-nav>Nosotros</a>
+        <a href="#faq" class="mobile-menu__link" data-nav>Dudas</a>
+        <a href="#contacto" class="mobile-menu__link" data-nav>Contacto</a>
+        <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="btn btn--pill btn--navy mobile-menu__cta">Empezar →</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ════════ HERO ════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <video class="hero__bg-video" autoplay muted loop playsinline poster="assets/images/hero-bg.jpg">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__grain"></div>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="label label--mono label--gray reveal-line">crea tu contenido · based in buenos aires</span>
+        <h1 class="hero__title clash-display">
+          <span class="reveal-line">EL PODER</span>
+          <span class="reveal-line">DE <span class="text-navy">[VER]</span>SE BIEN.</span>
+        </h1>
+        <p class="hero__sub reveal-line">Estrategia, contenido y publicidad bajo un mismo equipo. Para negocios que ya facturan bien y quieren que su marca lo demuestre.</p>
+        <div class="hero__ctas reveal-line">
+          <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20empezar%20un%20proyecto" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg btn--pulse">Empezar mi proyecto →</a>
+          <a href="#casos" class="hero__secondary-cta link-reveal">Ver casos reales ↓</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__image-wrapper">
+          <div class="hero__image-frame">
+            <img src="assets/images/hero-visual.jpg" alt="CREA TU CONTENIDO — produciendo contenido" class="hero__image">
+          </div>
+          <div class="corner-decoration corner-decoration--tl"></div>
+          <div class="corner-decoration corner-decoration--br"></div>
+          <div class="glass-card glass-card--hero">
+            <span class="label label--mono">// 001 — <span class="text-navy">[CREA]</span> TU CONTENIDO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator arrow -->
+    <div class="scroll-indicator">
+      <div class="scroll-indicator__mouse">
+        <div class="scroll-indicator__wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ CLIENTS CAROUSEL ════════ -->
+  <section class="clients-carousel" id="clients">
+    <div class="clients-carousel__track">
+      <div class="clients-carousel__slide"><img src="assets/logos/bookkeeperz.png" alt="Bookkeeperz" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/grupe-seguros.png" alt="Grupe Seguros" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/yamaha.png" alt="Yamaha" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/vittal.png" alt="Vittal" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/msc-cruises.png" alt="MSC Cruises" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/assist-card.png" alt="Assist Card" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/carlini.png" alt="Dra. Agustina Carlini" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/narrow.png" alt="Narrow" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/transportes-lastau.png" alt="Transportes Lastau" class="clients-carousel__logo"></div>
+      <!-- Duplicated for infinite scroll -->
+      <div class="clients-carousel__slide"><img src="assets/logos/bookkeeperz.png" alt="Bookkeeperz" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/grupe-seguros.png" alt="Grupe Seguros" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/yamaha.png" alt="Yamaha" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/vittal.png" alt="Vittal" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/msc-cruises.png" alt="MSC Cruises" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/assist-card.png" alt="Assist Card" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/carlini.png" alt="Dra. Agustina Carlini" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/narrow.png" alt="Narrow" class="clients-carousel__logo"></div>
+      <div class="clients-carousel__slide"><img src="assets/logos/transportes-lastau.png" alt="Transportes Lastau" class="clients-carousel__logo"></div>
+    </div>
+  </section>
+
+  <!-- ════════ MANIFESTO RECTOR ════════ -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto__grain"></div>
+    <div class="container manifesto__inner">
+      <span class="label label--mono label--dark manifesto__label scroll-reveal">// MANIFIESTO</span>
+      <h2 class="manifesto__line clash-display scroll-reveal split-reveal">
+        <span class="manifesto__muted">CREA NO DISEÑA</span> PRESENCIA.
+      </h2>
+      <h2 class="manifesto__line clash-display scroll-reveal split-reveal">
+        DISEÑA <span class="manifesto__highlight">PERCEPCIÓN</span>.
+      </h2>
+      <div class="manifesto__divider scroll-reveal"></div>
+      <p class="manifesto__body scroll-reveal">Una marca no vale por lo que publica. Vale por cómo se la recuerda. Trabajamos en ese espacio que hay entre lo que tu negocio realmente es — y cómo el mundo decide verlo.</p>
+    </div>
+  </section>
+
+  <!-- ════════ ROUTER DE INTENCIÓN — ¿Qué estás buscando hoy? ════════ -->
+  <section class="router section section--light" id="router">
+    <div class="container">
+      <div class="router__head">
+        <span class="label label--mono label--dark scroll-reveal">// EMPEZÁ POR ACÁ</span>
+        <h2 class="section-title section-title--dark clash-display scroll-reveal">
+          ¿QUÉ ESTÁS<br>
+          BUSCANDO HOY?
+        </h2>
+        <p class="body-text body-text--dark router__intro scroll-reveal">Cada negocio entra a CREA por un lugar distinto. Decinos el tuyo y te llevamos directo a la solución.</p>
+      </div>
+
+      <div class="router__grid">
+        <a href="pages/publicidad-online.html" class="router__card scroll-reveal stagger-card" style="--stagger:0">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="router__icon">🎯</span>
+          <span class="label label--mono label--navy">// PERFIL 01</span>
+          <h3 class="router__title clash-display">QUIERO MÁS<br>CLIENTES</h3>
+          <p class="router__copy">Tenés un buen producto pero no llegan consultas. Necesitás campañas que vendan, no impresiones.</p>
+          <div class="router__foot">
+            <span class="router__price">desde USD 200/mes</span>
+            <span class="router__cta">Ver Publicidad Online →</span>
+          </div>
+        </a>
+
+        <a href="pages/community-manager.html" class="router__card scroll-reveal stagger-card" style="--stagger:1">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="router__icon">📅</span>
+          <span class="label label--mono label--navy">// PERFIL 02</span>
+          <h3 class="router__title clash-display">NO SÉ QUÉ<br>PUBLICAR</h3>
+          <p class="router__copy">Postear te roba tiempo y energía. Querés un equipo que se ocupe de que tu marca esté presente, sin pensarlo.</p>
+          <div class="router__foot">
+            <span class="router__price">desde USD 250/mes</span>
+            <span class="router__cta">Ver Community Manager →</span>
+          </div>
+        </a>
+
+        <a href="pages/identidad-visual.html" class="router__card scroll-reveal stagger-card" style="--stagger:2">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="router__icon">✦</span>
+          <span class="label label--mono label--navy">// PERFIL 03</span>
+          <h3 class="router__title clash-display">MI MARCA NO ME<br>REPRESENTA</h3>
+          <p class="router__copy">Tu negocio creció pero tu identidad se quedó atrás. Querés una marca que transmita lo que realmente sos.</p>
+          <div class="router__foot">
+            <span class="router__price">desde USD 490</span>
+            <span class="router__cta">Ver Branding →</span>
+          </div>
+        </a>
+
+        <a href="#estrategia" class="router__card router__card--featured scroll-reveal stagger-card" style="--stagger:3">
+          <div class="corner-decoration corner-decoration--tl"></div>
+          <div class="corner-decoration corner-decoration--br"></div>
+          <span class="router__badge">PARA NEGOCIOS QUE YA INVIERTEN</span>
+          <span class="router__icon">↗</span>
+          <span class="label label--mono label--navy">// PERFIL 04</span>
+          <h3 class="router__title clash-display">QUIERO ESCALAR<br>EN SERIO</h3>
+          <p class="router__copy">Ya invertís en marketing pero está disperso. Necesitás un sistema que conecte estrategia, contenido, marca y pauta.</p>
+          <div class="router__foot">
+            <span class="router__price">Sesión 1:1 con Elías</span>
+            <span class="router__cta">Reservar diagnóstico →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ TICKER / MARQUEE ════════ -->
+  <section class="ticker" id="ticker" hidden>
+    <div class="ticker__track">
+      <div class="ticker__content">
+        <span><span class="text-navy">[CREA]</span>MOS ESTRATEGIA</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS CONTENIDO</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS IDENTIDAD</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS MARCAS</span>
+        <span class="ticker__dot">·</span>
+        <span>BUENOS AIRES</span>
+        <span class="ticker__dot">·</span>
+      </div>
+      <div class="ticker__content" aria-hidden="true">
+        <span><span class="text-navy">[CREA]</span>MOS ESTRATEGIA</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS CONTENIDO</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS IDENTIDAD</span>
+        <span class="ticker__dot">·</span>
+        <span><span class="text-navy">[CREA]</span>MOS MARCAS</span>
+        <span class="ticker__dot">·</span>
+        <span>BUENOS AIRES</span>
+        <span class="ticker__dot">·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ PROBLEMA ════════ -->
+  <section class="problema section section--light" id="problema">
+    <div class="container">
+      <span class="label label--mono label--dark scroll-reveal">// 001 — EL PROBLEMA QUE RESOLVEMOS</span>
+      <div class="problema__layout">
+        <div class="problema__text scroll-reveal slide-left">
+          <h2 class="section-title section-title--dark clash-display">
+            TU NEGOCIO VALE MÁS<br>
+            DE LO QUE TU MARCA<br>
+            COMUNICA.
+          </h2>
+          <p class="body-text body-text--dark">La mayoría de los negocios que trabajan bien tienen una presencia digital que no los representa. No es falta de esfuerzo — es falta de dirección.</p>
+        </div>
+        <div class="problema__number scroll-reveal">
+          <span class="giant-number">01</span>
+        </div>
+      </div>
+      <div class="problema__columns">
+        <div class="problema__col problema__col--antes scroll-reveal stagger-card" style="--stagger:0">
+          <span class="label label--mono label--dark-muted">ANTES</span>
+          <ul class="problema__list">
+            <li>— Publicás sin rumbo ni estrategia</li>
+            <li>— Tu marca no transmite lo que vale</li>
+            <li>— Se ve inconsistente o amateur</li>
+            <li>— Perdés tiempo improvisando</li>
+            <li>— No diferenciás tu propuesta</li>
+          </ul>
+        </div>
+        <div class="problema__col problema__col--despues scroll-reveal stagger-card" style="--stagger:1">
+          <div class="corner-decoration corner-decoration--tl"></div>
+          <div class="corner-decoration corner-decoration--br"></div>
+          <span class="label label--mono label--navy"><span class="text-navy">[CREA]</span></span>
+          <ul class="problema__list problema__list--check">
+            <li>✓ Estrategia clara y sistema sostenible</li>
+            <li>✓ Presencia que respalda tu valor real</li>
+            <li>✓ Identidad ordenada y profesional</li>
+            <li>✓ Contenido con intención y dirección</li>
+            <li>✓ Marca que posiciona y genera confianza</li>
+          </ul>
+        </div>
+      </div>
+      <div class="scroll-reveal">
+        <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20ordenar%20mi%20marca" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg">Quiero ordenar mi marca →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ SERVICIOS ════════ -->
+  <section class="servicios section section--dark" id="servicios">
+    <div class="servicios__grain"></div>
+    <div class="container">
+      <span class="label label--mono scroll-reveal">// 002 — LO QUE HACEMOS</span>
+      <h2 class="section-title clash-display scroll-reveal">5 SERVICIOS.<br>UN MISMO EQUIPO.</h2>
+      <p class="servicios__sub scroll-reveal">Cada uno resuelve un problema concreto. Todos hablan el mismo idioma — porque salen del mismo lugar.</p>
+
+      <div class="servicios__grid">
+        <a href="pages/community-manager.html" class="glass-card glass-card--service scroll-reveal stagger-card" style="--stagger:0">
+          <span class="service-badge">MÁS BUSCADO</span>
+          <span class="label label--mono label--navy">// 01</span>
+          <h3 class="service-title clash-display">COMMUNITY<br>MANAGER</h3>
+          <p class="service-for">Para negocios sin tiempo de publicar.</p>
+          <p class="service-body">Estrategia, diseño y gestión mensual. Tu marca presente todos los días, sin que toques una sola plantilla.</p>
+          <div class="service-foot">
+            <span class="service-price">desde USD 250/mes</span>
+            <span class="text-link link-reveal">Ver pack y precios →</span>
+          </div>
+          <div class="corner-decoration corner-decoration--br"></div>
+        </a>
+
+        <a href="pages/estrategia-contenidos.html" class="glass-card glass-card--service scroll-reveal stagger-card" style="--stagger:1">
+          <span class="label label--mono label--navy">// 02</span>
+          <h3 class="service-title clash-display">ESTRATEGIA<br>+ CONTENIDO</h3>
+          <p class="service-for">Para quien postea sin saber qué decir.</p>
+          <p class="service-body">Calendario editorial, guiones listos para grabar y producción mensual. Convertimos tu cabeza en un sistema.</p>
+          <div class="service-foot">
+            <span class="service-price">desde USD 200/mes</span>
+            <span class="text-link link-reveal">Ver pack y precios →</span>
+          </div>
+          <div class="corner-decoration corner-decoration--br"></div>
+        </a>
+
+        <a href="pages/publicidad-online.html" class="glass-card glass-card--service scroll-reveal stagger-card" style="--stagger:2">
+          <span class="label label--mono label--navy">// 03</span>
+          <h3 class="service-title clash-display">PUBLICIDAD<br>ONLINE</h3>
+          <p class="service-for">Para quien necesita ventas, no likes.</p>
+          <p class="service-body">Meta + Google + Pinterest gestionados como un solo embudo. Reportes semanales, plata medida en clientes reales.</p>
+          <div class="service-foot">
+            <span class="service-price">desde USD 200/mes</span>
+            <span class="text-link link-reveal">Ver pack y precios →</span>
+          </div>
+          <div class="corner-decoration corner-decoration--br"></div>
+        </a>
+
+        <a href="pages/identidad-visual.html" class="glass-card glass-card--service scroll-reveal stagger-card" style="--stagger:3">
+          <span class="label label--mono label--navy">// 04</span>
+          <h3 class="service-title clash-display">BRANDING<br>+ IDENTIDAD</h3>
+          <p class="service-for">Para marcas que crecieron más rápido que su imagen.</p>
+          <p class="service-body">Logo, manual, tipografía y aplicaciones. La base visual que sostiene todo lo demás — y no rehacés en 6 meses.</p>
+          <div class="service-foot">
+            <span class="service-price">desde USD 490</span>
+            <span class="text-link link-reveal">Ver pack y precios →</span>
+          </div>
+          <div class="corner-decoration corner-decoration--br"></div>
+        </a>
+
+        <a href="pages/diseno-web.html" class="glass-card glass-card--service scroll-reveal stagger-card" style="--stagger:4">
+          <span class="label label--mono label--navy">// 05</span>
+          <h3 class="service-title clash-display">DISEÑO<br>WEB</h3>
+          <p class="service-for">Para quien necesita un sitio que cierre, no que decore.</p>
+          <p class="service-body">Landing, e-commerce o web institucional con arquitectura de conversión. WhatsApp, pixel y SEO incluidos.</p>
+          <div class="service-foot">
+            <span class="service-price">desde USD 400</span>
+            <span class="text-link link-reveal">Ver pack y precios →</span>
+          </div>
+          <div class="corner-decoration corner-decoration--br"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ CASOS REALES ════════ -->
+  <!-- ════════ CASOS / RESULTADOS ════════ -->
+  <section class="casos section section--light" id="casos">
+    <div class="container">
+      <span class="label label--mono label--dark scroll-reveal">// 003 — CASOS REALES</span>
+      <h2 class="section-title section-title--dark clash-display scroll-reveal">
+        MARCAS QUE HOY<br>
+        SE PERCIBEN <span class="text-navy">DISTINTO</span>.
+      </h2>
+      <p class="body-text body-text--dark casos__intro scroll-reveal">Profesionales, empresas y negocios reales. Cada proyecto arrancó desde un lugar distinto — pero todos buscaban lo mismo: que su marca comunique a la altura de lo que hacen.</p>
+
+      <!-- ── Contenido & Estrategia ── -->
+      <div class="work-divider scroll-reveal">
+        <span class="work-divider__label label label--mono label--dark-muted">CONTENIDO & ESTRATEGIA</span>
+        <span class="work-divider__line"></span>
+      </div>
+
+      <div class="work-grid">
+        <!-- Featured: Pamela Monturano / Aura -->
+        <article class="work-card work-card--featured scroll-reveal">
+          <div class="work-card__visual">
+            <img src="assets/cases/pamela-monturano.png" alt="Pamela Monturano — Aura Odontología Estética" class="work-card__photo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Odontología estética</span>
+              <a href="https://www.instagram.com/odontologia_pmonturano/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de Pamela Monturano">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">PAMELA MONTURANO</h3>
+            <span class="work-card__sub">Aura — Odontología Estética & ATM</span>
+            <span class="work-card__service">Branding + Community Manager + Estrategia</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Consultorio con buena reputación pero sin identidad visual ni presencia digital profesional.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Marca premium con identidad propia, contenido estratégico y posicionamiento como referente en odontología estética.</p>
+              </div>
+            </div>
+            <!-- placeholder: quote pendiente de validación con cliente -->
+            <blockquote class="work-card__quote">"Hoy mi marca transmite exactamente lo que quiero que mis pacientes sientan al entrar al consultorio."<cite>— Pamela Monturano</cite></blockquote>
+          </div>
+        </article>
+
+        <!-- Grupe Seguros -->
+        <article class="work-card scroll-reveal stagger-card" style="--stagger:0">
+          <div class="work-card__visual">
+            <img src="assets/cases/grupe-seguros.png" alt="Grupe Seguros" class="work-card__photo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Seguros & finanzas</span>
+              <a href="https://www.instagram.com/grupeseguros/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de Grupe Seguros">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">GRUPE SEGUROS</h3>
+            <span class="work-card__service">Community Manager + Estrategia</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Marca reconocida en el rubro pero con comunicación digital dispersa y sin dirección editorial.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Contenido con sistema, tono profesional y presencia que transmite la solidez real del negocio.</p>
+              </div>
+            </div>
+            <blockquote class="work-card__quote">"Necesitábamos que la marca comunique solidez. CREA ordenó todo y hoy nuestra presencia está a la altura."<cite>— Grupe Seguros</cite></blockquote>
+          </div>
+        </article>
+
+        <!-- Dra. Celeste Nardanone -->
+        <article class="work-card scroll-reveal stagger-card" style="--stagger:1">
+          <div class="work-card__visual">
+            <img src="assets/cases/celeste-nardanone.png" alt="Dra. Celeste Nardanone" class="work-card__photo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Dermatología</span>
+              <a href="https://www.instagram.com/dracelestenardanone/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de Dra. Celeste Nardanone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">DRA. CELESTE NARDANONE</h3>
+            <span class="work-card__service">Community Manager + Estrategia</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Profesional con trayectoria pero sin presencia digital que la respalde ni estrategia de contenido.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Marca personal posicionada, contenido con dirección y pacientes que la encuentran por redes.</p>
+              </div>
+            </div>
+            <blockquote class="work-card__quote">"Pasé de no saber qué publicar a tener un sistema claro. Mi marca se percibe distinta."<cite>— Dra. Celeste Nardanone</cite></blockquote>
+          </div>
+        </article>
+
+        <!-- Bookkeeperz -->
+        <article class="work-card scroll-reveal stagger-card" style="--stagger:0">
+          <div class="work-card__visual">
+            <img src="assets/cases/bookkeeperz.png" alt="Bookkeeperz" class="work-card__photo work-card__photo--contain" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Contabilidad & fintech</span>
+              <a href="https://www.instagram.com/bookkeeperz.co/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de Bookkeeperz">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">BOOKKEEPERZ</h3>
+            <span class="work-card__service">Estrategia + Community Manager</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Publicaban sin línea editorial ni sistema. Las redes no generaban consultas.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Calendario estratégico, contenido en sistema y consultas entrando todas las semanas.</p>
+              </div>
+            </div>
+            <blockquote class="work-card__quote">"Pasamos de improvisar a tener una estrategia clara que refleja lo que somos."<cite>— Lucio, Bookkeeperz</cite></blockquote>
+          </div>
+        </article>
+
+        <!-- CareDentalUY / Dra. Agustina Carlini -->
+        <article class="work-card scroll-reveal stagger-card" style="--stagger:1">
+          <div class="work-card__visual">
+            <img src="assets/cases/agustina-carlini.png" alt="Dra. Agustina Carlini — CareDentalUY" class="work-card__photo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Odontología</span>
+              <a href="https://www.instagram.com/caredentaluy/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de CareDentalUY">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">CAREDENTALUY</h3>
+            <span class="work-card__sub">Dra. Agustina Carlini</span>
+            <span class="work-card__service">Community Manager + Contenido</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Clínica dental con buen flujo de pacientes pero sin presencia digital activa ni posicionamiento online.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Contenido profesional, comunicación consistente y una marca que ahora respalda la calidad del servicio.</p>
+              </div>
+            </div>
+            <blockquote class="work-card__quote">"Elías entiende el negocio y eso se nota en cada pieza que publica."<cite>— Dra. Agustina Carlini, CareDentalUY</cite></blockquote>
+          </div>
+        </article>
+
+        <!-- Transportes Lastau -->
+        <article class="work-card scroll-reveal stagger-card" style="--stagger:0">
+          <div class="work-card__visual work-card__visual--logo">
+            <img src="assets/logos/transportes-lastau.png" alt="Transportes Lastau" class="work-card__logo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Logística & transporte</span>
+              <a href="https://www.instagram.com/transporteslastau/" target="_blank" rel="noopener" class="work-card__ig" aria-label="Ver Instagram de Transportes Lastau">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <h3 class="work-card__name clash-display">TRANSPORTES LASTAU</h3>
+            <span class="work-card__service">Community Manager</span>
+            <div class="work-card__transform">
+              <div class="work-card__before">
+                <span class="work-card__transform-label">ANTES</span>
+                <p>Empresa consolidada pero sin comunicación digital. Cero presencia en redes sociales.</p>
+              </div>
+              <div class="work-card__after">
+                <span class="work-card__transform-label work-card__transform-label--after">CON CREA</span>
+                <p>Presencia activa y profesional, contenido que posiciona y una marca que crece sin que pierdan foco en lo operativo.</p>
+              </div>
+            </div>
+            <blockquote class="work-card__quote">"CREA se ocupa de nuestra comunicación y nos permite enfocarnos en lo que sabemos hacer."<cite>— Transportes Lastau</cite></blockquote>
+          </div>
+        </article>
+      </div>
+
+      <!-- ── Identidad & Branding ── -->
+      <div class="work-divider scroll-reveal">
+        <span class="work-divider__label label label--mono label--dark-muted">IDENTIDAD & BRANDING</span>
+        <span class="work-divider__line"></span>
+      </div>
+
+      <div class="work-grid work-grid--branding">
+        <!-- Branding Aura -->
+        <article class="work-card work-card--showcase scroll-reveal">
+          <div class="work-card__gallery">
+            <img src="assets/cases/aura-branding.png" alt="Aura — Sistema de identidad visual" class="work-card__showcase-img" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Branding integral</span>
+            </div>
+            <h3 class="work-card__name clash-display">AURA</h3>
+            <span class="work-card__sub">By Pamela Monturano — Odontología Estética & ATM</span>
+            <span class="work-card__service">Identidad visual completa + Sistema de marca</span>
+            <p class="work-card__desc">Diseño de identidad premium para consultorio de odontología estética. Concepto minimalista construido alrededor de una sonrisa abstracta que transmite calidez, bienestar y profesionalismo — sin caer en lo literal.</p>
+            <div class="work-card__tags">
+              <span>Logo</span><span>Paleta</span><span>Tipografías</span><span>Papelería</span><span>Packaging</span><span>Redes</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Branding DotZero -->
+        <article class="work-card work-card--showcase scroll-reveal">
+          <div class="work-card__gallery work-card__gallery--logo">
+            <img src="assets/cases/dotzero.png" alt="DotZero — Identidad visual" class="work-card__showcase-logo" loading="lazy">
+            <img src="assets/cases/dotzero-2.png" alt="DotZero — Variante" class="work-card__showcase-logo" loading="lazy">
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__head">
+              <span class="work-card__tag">Branding</span>
+            </div>
+            <h3 class="work-card__name clash-display">DOTZERO</h3>
+            <span class="work-card__service">Identidad visual + Sistema de marca</span>
+            <p class="work-card__desc">Diseño de marca para empresa de tecnología. Isotipo geométrico con carácter propio — fusión de las letras D y Z dentro de una estructura sólida. Azul eléctrico como acento sobre fondo oscuro para transmitir innovación y confianza.</p>
+            <div class="work-card__tags">
+              <span>Logo</span><span>Isotipo</span><span>Paleta</span><span>Aplicaciones</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="scroll-reveal" style="text-align:center; margin-top:48px">
+        <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20vi%20los%20casos%20y%20quiero%20hablar%20de%20mi%20marca" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg">Quiero un caso así para mi marca →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ IMPACT STRIP ════════ -->
+  <section class="impact-strip">
+    <div class="impact-strip__track">
+      <div class="impact-strip__items">
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__prefix">+</span>
+          <span class="impact-strip__value" data-counter="100">0</span>
+          <span class="impact-strip__label">marcas<br>transformadas</span>
+        </div>
+        <div class="impact-strip__sep"></div>
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__prefix">+</span>
+          <span class="impact-strip__value" data-counter="25">0</span>
+          <span class="impact-strip__label">rubros<br>distintos</span>
+        </div>
+        <div class="impact-strip__sep"></div>
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__prefix">+</span>
+          <span class="impact-strip__value" data-counter="10">0</span>
+          <span class="impact-strip__label">años<br>trabajando</span>
+        </div>
+        <div class="impact-strip__sep"></div>
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__icon">◉</span>
+          <span class="impact-strip__label">más<br>claridad</span>
+        </div>
+        <div class="impact-strip__sep"></div>
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__icon">✦</span>
+          <span class="impact-strip__label">más<br>autoridad</span>
+        </div>
+        <div class="impact-strip__sep"></div>
+        <div class="impact-strip__item scroll-reveal">
+          <span class="impact-strip__icon">→</span>
+          <span class="impact-strip__label">contenido con<br>dirección</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ MÉTODO ════════ -->
+  <section class="metodo section section--dark" id="metodo">
+    <div class="metodo__grain"></div>
+    <div class="container">
+      <div class="metodo__head">
+        <span class="label label--mono scroll-reveal">// 004 — CÓMO TRABAJAMOS</span>
+        <h2 class="section-title clash-display scroll-reveal">
+          CUATRO PASOS.<br>
+          UN <span class="text-navy">CRITERIO</span>.
+        </h2>
+        <p class="body-text metodo__intro scroll-reveal">No improvisamos. Cada proyecto entra por el mismo proceso — porque el criterio se construye con método, no con intuición suelta.</p>
+      </div>
+
+      <div class="metodo-timeline">
+        <!-- Step 1 -->
+        <div class="metodo-timeline__step scroll-reveal" data-step="1">
+          <div class="metodo-timeline__marker">
+            <span class="metodo-timeline__num">01</span>
+            <span class="metodo-timeline__line"></span>
+          </div>
+          <div class="metodo-timeline__card" data-accordion>
+            <div class="metodo-timeline__header">
+              <div>
+                <span class="metodo-timeline__tag label label--mono label--navy">DIAGNÓSTICO</span>
+                <span class="metodo-timeline__week">Semana 1</span>
+              </div>
+              <h3 class="metodo-timeline__title clash-display">Entendemos antes de opinar.</h3>
+              <span class="metodo-timeline__toggle">+</span>
+            </div>
+            <div class="metodo-timeline__body">
+              <p>Nos metemos adentro de tu negocio. Revisamos marca, comunicación, redes, audiencia, competencia y el punto donde te estás trabando. Salimos con un mapa real, no con supuestos.</p>
+              <ul class="metodo-timeline__list">
+                <li>Auditoría de marca y presencia digital</li>
+                <li>Entrevista con vos y tu equipo</li>
+                <li>Análisis de competencia y oportunidad</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="metodo-timeline__step scroll-reveal" data-step="2">
+          <div class="metodo-timeline__marker">
+            <span class="metodo-timeline__num">02</span>
+            <span class="metodo-timeline__line"></span>
+          </div>
+          <div class="metodo-timeline__card" data-accordion>
+            <div class="metodo-timeline__header">
+              <div>
+                <span class="metodo-timeline__tag label label--mono label--navy">DIRECCIÓN</span>
+                <span class="metodo-timeline__week">Semana 2</span>
+              </div>
+              <h3 class="metodo-timeline__title clash-display">Definimos el criterio.</h3>
+              <span class="metodo-timeline__toggle">+</span>
+            </div>
+            <div class="metodo-timeline__body">
+              <p>Armamos la dirección creativa y estratégica. Qué decimos, cómo lo decimos, qué no decimos. Identidad visual, tono, pilares de contenido y hoja de ruta. Acá nace el sistema.</p>
+              <ul class="metodo-timeline__list">
+                <li>Dirección creativa y posicionamiento</li>
+                <li>Estrategia editorial + pilares de contenido</li>
+                <li>Sistema visual y tonal</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="metodo-timeline__step scroll-reveal" data-step="3">
+          <div class="metodo-timeline__marker">
+            <span class="metodo-timeline__num">03</span>
+            <span class="metodo-timeline__line"></span>
+          </div>
+          <div class="metodo-timeline__card" data-accordion>
+            <div class="metodo-timeline__header">
+              <div>
+                <span class="metodo-timeline__tag label label--mono label--navy">EJECUCIÓN</span>
+                <span class="metodo-timeline__week">Semanas 3 – 4</span>
+              </div>
+              <h3 class="metodo-timeline__title clash-display">Producimos un mes entero.</h3>
+              <span class="metodo-timeline__toggle">+</span>
+            </div>
+            <div class="metodo-timeline__body">
+              <p>Producción mensual real: calendario, guiones, grabación, diseño, edición y entrega lista para publicar. Todo con el mismo equipo. Vos revisás, nosotros ejecutamos.</p>
+              <ul class="metodo-timeline__list">
+                <li>Producción de contenido mensual</li>
+                <li>Diseño y edición in-house</li>
+                <li>Publicación y gestión activa</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="metodo-timeline__step scroll-reveal" data-step="4">
+          <div class="metodo-timeline__marker">
+            <span class="metodo-timeline__num">04</span>
+            <span class="metodo-timeline__dot"></span>
+          </div>
+          <div class="metodo-timeline__card" data-accordion>
+            <div class="metodo-timeline__header">
+              <div>
+                <span class="metodo-timeline__tag label label--mono label--navy">SISTEMA</span>
+                <span class="metodo-timeline__week">Mes a mes</span>
+              </div>
+              <h3 class="metodo-timeline__title clash-display">Medimos y ajustamos.</h3>
+              <span class="metodo-timeline__toggle">+</span>
+            </div>
+            <div class="metodo-timeline__body">
+              <p>Reporte, lectura de métricas, qué funcionó, qué no, qué cambia. No es "mandar posteos": es construir un sistema que aprende. Tu marca crece porque el proceso se afila.</p>
+              <ul class="metodo-timeline__list">
+                <li>Reporte mensual con decisiones</li>
+                <li>Iteración sobre lo que funciona</li>
+                <li>Sistema que mejora en el tiempo</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ DIFERENCIAL — ECOSISTEMA ════════ -->
+  <section class="diferencial section section--light" id="diferencial">
+    <div class="diferencial__bg-grain"></div>
+    <div class="container">
+      <span class="label label--mono label--dark scroll-reveal">// 005 — POR QUÉ CREA</span>
+      <h2 class="section-title section-title--dark clash-display scroll-reveal">
+        NO TE ARMAMOS<br>
+        UN POSTEO.<br>
+        TE ARMAMOS<br>
+        LA <span class="text-navy">MÁQUINA</span>.
+      </h2>
+      <p class="body-text body-text--dark diferencial__intro scroll-reveal">La mayoría de las agencias entregan piezas sueltas: un logo por acá, un calendario por allá, una campaña que no conversa con tu identidad. En CREA todo sale del mismo lugar — y eso cambia los resultados.</p>
+
+      <div class="diferencial__grid">
+        <div class="diferencial__card scroll-reveal stagger-card" style="--stagger:0">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="label label--mono label--navy">// 01 — VOLUMEN</span>
+          <div class="diferencial__big">
+            <span class="diferencial__number counter-number" data-target="30">0</span>
+            <span class="diferencial__unit">DÍAS POR PRODUCCIÓN</span>
+          </div>
+          <p class="diferencial__text">Cada sesión te deja <strong>un mes entero de contenido</strong>. Calendario, guiones, grabación, edición y entrega lista para publicar. Vos te enfocás en tu negocio.</p>
+        </div>
+
+        <div class="diferencial__card scroll-reveal stagger-card" style="--stagger:1">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="label label--mono label--navy">// 02 — UNA SOLA VOZ</span>
+          <div class="diferencial__big">
+            <span class="diferencial__number">∞</span>
+            <span class="diferencial__unit">PIEZAS CONECTADAS</span>
+          </div>
+          <p class="diferencial__text">Tu logo, tus reels, tus ads y tu web <strong>salen del mismo equipo</strong>. Tu marca deja de parecer cinco proveedores distintos y empieza a sentirse como una sola voz.</p>
+        </div>
+
+        <div class="diferencial__card scroll-reveal stagger-card" style="--stagger:2">
+          <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+          <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          <span class="label label--mono label--navy">// 03 — SIN INTERMEDIARIOS</span>
+          <div class="diferencial__big">
+            <span class="diferencial__number counter-number" data-target="1">0</span>
+            <span class="diferencial__unit">EQUIPO PROPIO</span>
+          </div>
+          <p class="diferencial__text">No tercerizamos producción ni diseño. <strong>Dirección, cámara, edición y estrategia</strong> son nosotros — el que entiende tu marca es el que la hace.</p>
+        </div>
+      </div>
+
+      <blockquote class="diferencial__quote scroll-reveal">
+        "No vendemos posteos. Hacemos que tu marca venda lo que vale."
+      </blockquote>
+
+      <div class="scroll-reveal">
+        <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20hablar%20de%20mi%20marca" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg">Hablemos de tu marca →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ SESIÓN ESTRATÉGICA ════════ -->
+  <section class="sesion section section--light" id="estrategia">
+    <div class="container">
+      <!-- Spinning decorative SVG -->
+      <div class="spinning-badge scroll-reveal">
+        <svg viewBox="0 0 200 200" class="spinning-badge__svg">
+          <defs>
+            <path id="circlePath" d="M100,100 m-75,0 a75,75 0 1,1 150,0 a75,75 0 1,1 -150,0"/>
+          </defs>
+          <text>
+            <textPath href="#circlePath" class="spinning-badge__text">SESIÓN ESTRATÉGICA · [CREA] · 90 MINUTOS · ONLINE · </textPath>
+          </text>
+        </svg>
+      </div>
+
+      <span class="label label--mono label--dark scroll-reveal">EMPEZÁ DESDE ACÁ</span>
+      <h2 class="section-title section-title--dark section-title--xl clash-display scroll-reveal">
+        ¿NO SABÉS<br>
+        POR DÓNDE<br>
+        EMPEZAR?<br>
+        ESTO ES PARA VOS.
+      </h2>
+      <p class="body-text body-text--dark sesion__body scroll-reveal">La Sesión Estratégica es el punto de partida para ordenar tu marca. En <span class="counter-inline" data-target="90">0</span> minutos trabajamos juntos: diagnóstico, estrategia, revisión de redes y hoja de ruta accionable. Te vas con pasos concretos.</p>
+
+      <div class="sesion__meta scroll-reveal">
+        <span class="meta-tag"><span class="counter-number" data-target="90">0</span> MINUTOS</span>
+        <span class="meta-tag">100% ONLINE</span>
+        <span class="meta-tag">GRABACIÓN INCLUIDA</span>
+        <span class="meta-tag">RESUMEN PERSONALIZADO</span>
+      </div>
+
+      <!-- Giant counter -->
+      <div class="sesion__giant-counter scroll-reveal">
+        <span class="giant-counter__number counter-number" data-target="90">0</span>
+        <span class="giant-counter__label">MINUTOS</span>
+      </div>
+
+      <div class="glass-card glass-card--sesion scroll-reveal">
+        <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+        <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+        <span class="label label--mono label--gray">SESIÓN ESTRATÉGICA <span class="text-navy">[CREA]</span></span>
+        <h3 class="sesion__card-title clash-display">Ordenamos tu marca.<br>Definimos el camino.</h3>
+        <div class="sesion__divider"></div>
+        <ul class="sesion__checklist">
+          <li>✓ Diagnóstico de marca y comunicación actual</li>
+          <li>✓ Estrategia de contenidos y posicionamiento</li>
+          <li>✓ Revisión de redes e identidad digital</li>
+          <li>✓ Hoja de ruta accionable con pasos priorizados</li>
+        </ul>
+      </div>
+
+      <div class="sesion__ctas scroll-reveal">
+        <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20reservar%20mi%20diagn%C3%B3stico%20de%20marca" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg btn--pulse">Reservar mi diagnóstico →</a>
+        <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20tengo%20dudas%20sobre%20la%20sesi%C3%B3n%20estrat%C3%A9gica" target="_blank" rel="noopener" class="sesion__secondary link-reveal">¿Tenés dudas? Escribinos antes →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ TESTIMONIALES ════════ -->
+  <!-- ════════ TESTIMONIALES ════════ -->
+  <section class="voices section section--dark" id="testimoniales">
+    <div class="voices__grain"></div>
+    <div class="container">
+      <span class="label label--mono scroll-reveal">// LO QUE DICEN</span>
+      <h2 class="section-title clash-display scroll-reveal">
+        QUIENES TRABAJAN<br>
+        CON <span class="text-navy">NOSOTROS</span>.
+      </h2>
+      <p class="body-text voices__intro scroll-reveal">No son reviews. Son personas y negocios reales que hoy se comunican distinto.</p>
+
+      <div class="voices-grid">
+        <!-- Large: Pamela Monturano -->
+        <div class="voice voice--large scroll-reveal" style="--stagger:0">
+          <div class="voice__photo-wrap">
+            <img src="assets/cases/pamela-monturano.png" alt="Pamela Monturano" class="voice__photo" loading="lazy">
+          </div>
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">Hoy mi marca transmite exactamente lo que quiero que mis pacientes sientan al entrar al consultorio. CREA construyó algo que realmente me representa.</p>
+            <div class="voice__author">
+              <span class="voice__name">PAMELA MONTURANO</span>
+              <span class="voice__role">Aura — Odontología Estética</span>
+            </div>
+            <a href="https://www.instagram.com/odontologia_pmonturano/" target="_blank" rel="noopener" class="voice__ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Medium: Grupe Seguros -->
+        <div class="voice scroll-reveal" style="--stagger:1">
+          <div class="voice__photo-wrap">
+            <img src="assets/cases/grupe-seguros.png" alt="Grupe Seguros" class="voice__photo" loading="lazy">
+          </div>
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">Necesitábamos que la marca comunique solidez y confianza. Hoy nuestra presencia digital está a la altura del negocio.</p>
+            <div class="voice__author">
+              <span class="voice__name">GRUPE SEGUROS</span>
+              <span class="voice__role">Seguros & Finanzas</span>
+            </div>
+            <a href="https://www.instagram.com/grupeseguros/" target="_blank" rel="noopener" class="voice__ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Medium: Celeste Nardanone -->
+        <div class="voice scroll-reveal" style="--stagger:2">
+          <div class="voice__photo-wrap">
+            <img src="assets/cases/celeste-nardanone.png" alt="Dra. Celeste Nardanone" class="voice__photo" loading="lazy">
+          </div>
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">Pasé de no saber qué publicar a tener un sistema claro. Los pacientes me dicen que me encontraron por redes.</p>
+            <div class="voice__author">
+              <span class="voice__name">DRA. CELESTE NARDANONE</span>
+              <span class="voice__role">Dermatología</span>
+            </div>
+            <a href="https://www.instagram.com/dracelestenardanone/" target="_blank" rel="noopener" class="voice__ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Large: Agustina Carlini -->
+        <div class="voice voice--large scroll-reveal" style="--stagger:0">
+          <div class="voice__photo-wrap">
+            <img src="assets/cases/agustina-carlini.png" alt="Dra. Agustina Carlini" class="voice__photo" loading="lazy">
+          </div>
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">Elías entiende el negocio antes de diseñar. Eso se nota en cada pieza y en cómo los pacientes perciben mi marca. La identidad que armamos juntos elevó todo.</p>
+            <div class="voice__author">
+              <span class="voice__name">DRA. AGUSTINA CARLINI</span>
+              <span class="voice__role">Odontología</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Small: Bookkeeperz -->
+        <div class="voice voice--accent scroll-reveal" style="--stagger:1">
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">Pasamos de improvisar contenido a tener una estrategia que refleja lo que somos. Las consultas ahora llegan solas.</p>
+            <div class="voice__author">
+              <span class="voice__name">LUCIO — BOOKKEEPERZ</span>
+              <span class="voice__role">Contabilidad & Fintech</span>
+            </div>
+            <a href="https://www.instagram.com/bookkeeperz.co/" target="_blank" rel="noopener" class="voice__ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Small: Transportes Lastau -->
+        <div class="voice scroll-reveal" style="--stagger:2">
+          <div class="voice__content">
+            <span class="voice__mark">"</span>
+            <p class="voice__text">CREA se ocupa de nuestra comunicación y nos permite enfocarnos en lo que sabemos hacer. La marca creció sin que tengamos que pensar en redes.</p>
+            <div class="voice__author">
+              <span class="voice__name">TRANSPORTES LASTAU</span>
+              <span class="voice__role">Logística & Transporte</span>
+            </div>
+            <a href="https://www.instagram.com/transporteslastau/" target="_blank" rel="noopener" class="voice__ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ SOBRE NOSOTROS ════════ -->
+  <section class="nosotros section section--light" id="nosotros">
+    <div class="container">
+      <div class="nosotros__layout">
+        <div class="nosotros__visual scroll-reveal slide-left">
+          <div class="nosotros__image-wrapper">
+            <img src="assets/images/elias.jpg" alt="Elías Alexander" class="nosotros__image">
+            <div class="corner-decoration corner-decoration--tl corner-decoration--dark"></div>
+            <div class="corner-decoration corner-decoration--br corner-decoration--dark"></div>
+          </div>
+          <div class="glass-card glass-card--nosotros">
+            <span class="nosotros__card-name">ELÍAS ALEXANDER</span>
+            <span class="nosotros__card-role">FUNDADOR · DISEÑADOR · CONTENT CREATOR</span>
+            <span class="nosotros__card-location">BUENOS AIRES</span>
+          </div>
+        </div>
+        <div class="nosotros__text scroll-reveal slide-right">
+          <span class="label label--mono label--dark">// SOBRE NOSOTROS</span>
+          <h2 class="section-title section-title--dark clash-display">
+            NO SOMOS<br>
+            UNA AGENCIA<br>
+            MÁS.
+          </h2>
+          <p class="body-text body-text--dark"><span class="text-navy">[CREA]</span> nació para cerrar la distancia entre el valor real de una marca y cómo el mundo la percibe. No desde la teoría — desde la práctica, desde trabajar con negocios reales y ver una y otra vez que el problema no era publicar más, sino tener claridad, dirección e identidad.</p>
+          <blockquote class="nosotros__quote">
+            "Cuando creemos, creamos.<br>
+            Y al crear, conectamos."
+          </blockquote>
+          <a href="https://wa.me/5491139261873?text=Hola%20Eli%CC%81as%2C%20quiero%20trabajar%20con%20CREA" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--lg">Trabajemos juntos →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ CONTACTO — FORM ════════ -->
+  <section class="contacto section section--dark" id="contacto">
+    <div class="contacto__bg-grain"></div>
+    <div class="container contacto__container">
+      <div class="contacto__intro">
+        <span class="label label--mono label--navy scroll-reveal">// 006 — HABLEMOS</span>
+        <h2 class="section-title clash-display scroll-reveal">
+          CONTANOS<br>
+          DÓNDE ESTÁS.<br>
+          TE LLEVAMOS<br>
+          MÁS LEJOS.
+        </h2>
+        <p class="body-text contacto__sub scroll-reveal">Respondemos en menos de 24hs hábiles. Si tu proyecto encaja con lo que hacemos, te armamos una propuesta concreta. Si no, te decimos por qué — sin vueltas. <strong>Sin spam, sin compromiso.</strong></p>
+        <ul class="contacto__list scroll-reveal">
+          <li><span class="text-navy">[</span> ✓ <span class="text-navy">]</span> Respuesta en menos de 24hs hábiles</li>
+          <li><span class="text-navy">[</span> ✓ <span class="text-navy">]</span> Propuesta personalizada en 48hs</li>
+          <li><span class="text-navy">[</span> ✓ <span class="text-navy">]</span> Sin spam. Sin compromiso.</li>
+        </ul>
+      </div>
+
+      <div class="contacto__form-wrapper scroll-reveal">
+        <div class="corner-decoration corner-decoration--tl"></div>
+        <div class="corner-decoration corner-decoration--br"></div>
+
+        <form class="contacto__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label class="form-field">
+              <span class="form-field__label">NOMBRE</span>
+              <input type="text" name="nombre" required autocomplete="name" placeholder="Cómo te llamás">
+            </label>
+            <label class="form-field">
+              <span class="form-field__label">EMAIL <span class="text-navy">*</span></span>
+              <input type="email" name="email" required autocomplete="email" placeholder="tu@email.com">
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span class="form-field__label">WHATSAPP (opcional)</span>
+            <input type="tel" name="whatsapp" autocomplete="tel" placeholder="+54 9 11 ...">
+          </label>
+
+          <label class="form-field">
+            <span class="form-field__label">¿QUÉ ESTÁS BUSCANDO?</span>
+            <select name="servicio">
+              <option value="">— Elegí uno —</option>
+              <option value="ads">Quiero más clientes (Publicidad)</option>
+              <option value="community-manager">No sé qué publicar (Community Manager)</option>
+              <option value="estrategia-contenidos">Necesito estrategia y contenido</option>
+              <option value="identidad-visual">Mi marca no me representa (Branding)</option>
+              <option value="diseno-web">Necesito una web que convierta</option>
+              <option value="ecosistema">Quiero el ecosistema completo</option>
+              <option value="sesion-estrategica">Sesión estratégica 1:1</option>
+              <option value="otro">Aún no lo sé / Otro</option>
+            </select>
+          </label>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span class="form-field__label">TAMAÑO DE TU NEGOCIO</span>
+              <select name="tamano">
+                <option value="">— Elegí uno —</option>
+                <option value="emprendedor">Estoy empezando</option>
+                <option value="pyme-pequena">Equipo de 2–10 personas</option>
+                <option value="pyme-media">Equipo de 10+ personas</option>
+                <option value="consolidado">Marca consolidada</option>
+              </select>
+            </label>
+            <label class="form-field">
+              <span class="form-field__label">PRESUPUESTO MENSUAL</span>
+              <select name="presupuesto">
+                <option value="">— Elegí uno —</option>
+                <option value="0-300">Hasta USD 300</option>
+                <option value="300-700">USD 300 – 700</option>
+                <option value="700-1500">USD 700 – 1.500</option>
+                <option value="1500+">USD 1.500+</option>
+                <option value="no-se">No estoy seguro</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span class="form-field__label">CONTANOS UN POCO</span>
+            <textarea name="mensaje" rows="4" placeholder="¿Qué necesitás? ¿Hace cuánto tenés tu marca? ¿Por dónde sentís que estás trabado?"></textarea>
+          </label>
+
+          <label class="form-checkbox">
+            <input type="checkbox" name="newsletter" checked>
+            <span>Quiero recibir el newsletter mensual de <span class="text-navy">[CREA]</span></span>
+          </label>
+
+          <button type="submit" class="btn btn--pill btn--navy btn--lg form-submit">
+            <span class="form-submit__label">Enviar mensaje →</span>
+          </button>
+
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ FAQ ════════ -->
+  <section class="faq section section--light" id="faq">
+    <div class="container">
+      <div class="faq__head">
+        <span class="label label--mono label--dark scroll-reveal">// 007 — DUDAS FRECUENTES</span>
+        <h2 class="section-title section-title--dark clash-display scroll-reveal">
+          ANTES DE<br>
+          ESCRIBIRNOS.
+        </h2>
+      </div>
+
+      <div class="faq__list">
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:0">
+          <summary class="faq__q">
+            <span>¿Trabajan con marcas chicas o solo grandes?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">Trabajamos con negocios que ya están funcionando — desde profesionales que crecieron y necesitan ordenar su marca, hasta pymes con equipos de 10+. No es cuestión de tamaño, es cuestión de tener algo que valga la pena comunicar.</div>
+        </details>
+
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:1">
+          <summary class="faq__q">
+            <span>¿Necesito tener mi marca lista antes de empezar?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">No. Si tu identidad no está resuelta, lo primero es ordenarla — eso es exactamente lo que hacemos en Branding o en la Sesión Estratégica. Empezar a publicar sobre una marca confusa es tirar plata.</div>
+        </details>
+
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:2">
+          <summary class="faq__q">
+            <span>¿En cuánto tiempo veo resultados?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">Depende del servicio. En Ads bien gestionados, 2 a 4 semanas para los primeros aprendizajes. En Community Manager, el primer mes ordena, el segundo posiciona, del tercero en adelante crece. Branding y Web son entregas con plazo cerrado.</div>
+        </details>
+
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:3">
+          <summary class="faq__q">
+            <span>¿Qué pasa si no estoy conforme con el trabajo?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">Cada pack incluye revisiones definidas en el brief inicial. No trabajamos con contratos atados — si algo no está funcionando, lo conversamos y lo ajustamos. Si igual no encaja, no te retenemos.</div>
+        </details>
+
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:4">
+          <summary class="faq__q">
+            <span>¿Cómo se paga? ¿Hay permanencia?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">Pago adelantado por transferencia o efectivo, factura C (precio + IVA). Los servicios mensuales son mes a mes — no hay permanencia ni letra chica. Los proyectos cerrados (branding, web) se pagan 50% al inicio, 50% a la entrega.</div>
+        </details>
+
+        <details class="faq__item scroll-reveal stagger-card" style="--stagger:5">
+          <summary class="faq__q">
+            <span>¿Hacen producción de fotos y video?</span>
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq__a">Sí. Equipo propio: dirección creativa, cámara, fotografía, estilismo y edición. Producimos en CABA con viáticos incluidos en el Pack Full Crea, o se cotiza aparte en los packs más chicos.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ CTA FINAL ════════ -->
+  <section class="cta-final section section--dark">
+    <div class="cta-final__grain"></div>
+    <div class="container cta-final__container">
+      <span class="label label--mono label--navy scroll-reveal">ES EL MOMENTO.</span>
+      <h2 class="section-title section-title--xl clash-display scroll-reveal">
+        SI ALGUNA DE<br>
+        ESTAS ES TU<br>
+        SITUACIÓN.
+      </h2>
+      <div class="cta-final__list scroll-reveal">
+        <p>Publicás y nadie te escribe.</p>
+        <p>Tu marca no transmite lo que vale.</p>
+        <p>No sabés por dónde empezar.</p>
+        <p>Tenés un buen negocio pero tu presencia no lo refleja.</p>
+        <p>Querés crecer pero necesitás una base sólida.</p>
+      </div>
+
+      <div class="decorative-separator scroll-reveal">
+        <span class="decorative-separator__line"></span>
+        <span class="decorative-separator__icon text-navy">[</span>
+        <span class="decorative-separator__dot"></span>
+        <span class="decorative-separator__icon text-navy">]</span>
+        <span class="decorative-separator__line"></span>
+      </div>
+
+      <h3 class="section-title clash-display scroll-reveal">
+        EMPECEMOS<br>
+        ESTA SEMANA.
+      </h3>
+      <div class="scroll-reveal">
+        <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--xl btn--pulse">Escribinos por WhatsApp →</a>
+      </div>
+      <span class="label label--mono label--gray cta-final__note scroll-reveal">Respondemos en menos de 24hs · Lun–Vie 8–16hs ARG</span>
+    </div>
+  </section>
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <img src="assets/images/logo.png" alt="CREA TU CONTENIDO" class="footer__logo-img">
+        <span class="label label--mono label--gray">based in buenos aires</span>
+        <span class="footer__copy">© 2026 CREA TU CONTENIDO</span>
+      </div>
+      <div class="footer__col footer__col--links">
+        <a href="#servicios" class="footer__link">Servicios</a>
+        <a href="#estrategia" class="footer__link">Sesión Estratégica</a>
+        <a href="#nosotros" class="footer__link">Nosotros</a>
+        <a href="#contacto" class="footer__link">Contacto</a>
+      </div>
+      <div class="footer__col footer__col--contact">
+        <a href="https://instagram.com/creatucontenidook" target="_blank" rel="noopener" class="footer__link">Instagram: @creatucontenidook</a>
+        <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="footer__link">WhatsApp: 11 3926-1873</a>
+        <a href="mailto:creatucontenido.contacto@gmail.com" class="footer__link">creatucontenido.contacto@gmail.com</a>
+        <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--sm">Empezar →</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════ MOBILE STICKY CTA ════════ -->
+  <div class="mobile-sticky-cta" id="mobileStickyBtn">
+    <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="btn btn--pill btn--navy btn--sticky">Escribinos →</a>
+  </div>
+
+  <!-- ════════ WHATSAPP CHAT WIDGET ════════ -->
+  <div class="wa-chat" id="waChat" data-page="home" data-wa-context="me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios">
+    <div class="wa-chat__panel" id="waChatPanel" role="dialog" aria-label="Chat con CREA TU CONTENIDO" aria-hidden="true">
+      <div class="wa-chat__panel-header">
+        <div class="wa-chat__avatar">
+          <img src="assets/images/elias.jpg" alt="Elías Alexander" />
+          <span class="wa-chat__status-dot" aria-hidden="true"></span>
+        </div>
+        <div class="wa-chat__header-text">
+          <div class="wa-chat__name">Elías · CREA</div>
+          <div class="wa-chat__status-text">En línea · responde rápido</div>
+        </div>
+        <button type="button" class="wa-chat__close" id="waChatClose" aria-label="Cerrar chat">×</button>
+      </div>
+      <div class="wa-chat__panel-body">
+        <p class="wa-chat__greeting">¡Hola! 👋 Soy <strong>Elías</strong>, fundador de CREA. Contame qué necesitás y armamos algo a medida.</p>
+        <div class="wa-chat__quick-actions">
+          <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20pedir%20un%20presupuesto" target="_blank" rel="noopener" class="wa-chat__quick">
+            <span class="wa-chat__quick-icon">💬</span>
+            <span>Quiero un presupuesto</span>
+            <span class="wa-chat__quick-arrow">→</span>
+          </a>
+          <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20me%20gustar%C3%ADa%20ver%20servicios%20y%20precios" target="_blank" rel="noopener" class="wa-chat__quick">
+            <span class="wa-chat__quick-icon">📋</span>
+            <span>Ver servicios y precios</span>
+            <span class="wa-chat__quick-arrow">→</span>
+          </a>
+          <a href="https://wa.me/5491139261873?text=Hola%20CREA%2C%20quiero%20agendar%20una%20llamada%20de%20descubrimiento" target="_blank" rel="noopener" class="wa-chat__quick">
+            <span class="wa-chat__quick-icon">📅</span>
+            <span>Agendar llamada gratuita</span>
+            <span class="wa-chat__quick-arrow">→</span>
+          </a>
+          <a href="https://wa.me/5491139261873" target="_blank" rel="noopener" class="wa-chat__quick" data-wa-cta>
+            <span class="wa-chat__quick-icon">✏️</span>
+            <span data-wa-cta-label>Escribir mensaje libre</span>
+            <span class="wa-chat__quick-arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="wa-chat__panel-footer">Lun a Vie · 10 a 18 hs · Buenos Aires</div>
+    </div>
+    <button type="button" class="wa-chat__trigger" id="waChatTrigger" aria-expanded="false" aria-controls="waChatPanel" aria-label="Abrir chat con CREA">
+      <span class="wa-chat__bubble-icon">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+          <path d="M16.003 3C9.374 3 4 8.373 4 15.003c0 2.385.702 4.604 1.91 6.468L4 29l7.725-1.858a11.93 11.93 0 0 0 4.278.79h.003c6.628 0 12.001-5.373 12.001-12.002C27.007 8.373 21.634 3 16.003 3zm0 21.831c-1.33 0-2.642-.336-3.797-.971l-.272-.156-4.585 1.103 1.126-4.449-.177-.28a9.792 9.792 0 0 1-1.5-5.175c0-5.428 4.42-9.847 9.853-9.847 2.631 0 5.102 1.025 6.96 2.885a9.78 9.78 0 0 1 2.884 6.968c0 5.429-4.42 9.922-9.862 9.922zm5.418-7.372c-.297-.148-1.758-.866-2.03-.965-.273-.1-.471-.148-.67.148-.197.297-.767.965-.94 1.162-.173.199-.347.223-.644.075-.298-.149-1.254-.463-2.39-1.475-.883-.788-1.48-1.762-1.653-2.06-.173-.297-.018-.458.13-.605.133-.132.297-.347.445-.52.148-.173.198-.298.297-.497.1-.2.05-.372-.025-.52-.074-.149-.67-1.613-.917-2.21-.242-.58-.488-.501-.67-.51l-.571-.01c-.198 0-.52.074-.793.371-.273.298-1.04 1.016-1.04 2.48 0 1.464 1.065 2.877 1.213 3.076.148.198 2.096 3.2 5.078 4.487.71.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.007-1.412.247-.694.247-1.288.173-1.412-.074-.125-.272-.199-.57-.347z"/>
+        </svg>
+      </span>
+      <span class="wa-chat__trigger-label">¿Hablamos?</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
